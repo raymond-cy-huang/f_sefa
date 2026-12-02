@@ -1,0 +1,9 @@
+split,branch,candidate,mean_target_pattern_cosine,min_target_pattern_cosine,polarity_consistency_fraction
+selection,regional_energy,0,1.0,1.0,1.0
+selection,regional_energy,1,1.0,1.0,1.0
+selection,cross_identity_coherence,0,0.9999999999999999,0.9999999999999999,1.0
+selection,cross_identity_coherence,1,0.9999999999999997,0.9999999999999997,1.0
+heldout,regional_energy,0,1.0000000000000002,1.0000000000000002,1.0
+heldout,regional_energy,1,0.9999999999999999,0.9999999999999999,1.0
+heldout,cross_identity_coherence,0,0.9999999999999999,0.9999999999999999,1.0
+heldout,cross_identity_coherence,1,0.9999999999999997,0.9999999999999997,1.0

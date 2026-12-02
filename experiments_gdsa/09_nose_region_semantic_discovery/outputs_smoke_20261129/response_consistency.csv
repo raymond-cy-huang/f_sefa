@@ -1,0 +1,9 @@
+split,branch,candidate,mean_response_pattern_cosine,min_response_pattern_cosine,polarity_consistency_fraction
+selection,resefa_energy,0,1.0000000000000002,1.0000000000000002,1.0
+selection,resefa_energy,1,0.9999999999999999,0.9999999999999999,1.0
+selection,gdsa_coherence,0,1.0,1.0,1.0
+selection,gdsa_coherence,1,0.9999999999999999,0.9999999999999999,1.0
+heldout,resefa_energy,0,0.9999999999999998,0.9999999999999998,1.0
+heldout,resefa_energy,1,1.0,1.0,1.0
+heldout,gdsa_coherence,0,1.0,1.0,1.0
+heldout,gdsa_coherence,1,1.0,1.0,1.0

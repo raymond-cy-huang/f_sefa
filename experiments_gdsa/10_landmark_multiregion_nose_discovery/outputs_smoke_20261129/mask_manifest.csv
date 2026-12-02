@@ -1,0 +1,5 @@
+split,seed,landmark_status,overlay
+train,11,fallback:RuntimeError,mask_overlays/train/seed_00011.png
+train,29,detected,mask_overlays/train/seed_00029.png
+selection,131,detected,mask_overlays/selection/seed_00131.png
+heldout,211,detected,mask_overlays/heldout/seed_00211.png
